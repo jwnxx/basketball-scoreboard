@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Basektball Scoreboard</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="imace/x-icon" href="fav.png">
+</head>
+
+<body>
+    <h1>Basektball Scoreboard 🏀</h1>
+    <div class="container">
+        <div>
+            <h3>HOME</h3>
+            <div class="result">
+                <h4 id="home-res">0</h4>
+            </div>
+            <button onclick="addOneHome()">+1</button>
+            <button onclick="addTwoHome()">+2</button>
+            <button onclick="addThreeHome()">+3</button>
+        </div>
+        <div>
+            <h3>GUEST</h3>
+            <div class="result">
+                <h4 id="guest-res">0</h4>
+            </div>
+            <button onclick="addOneGuest()">+1</button>
+            <button onclick="addTwoGuest()">+2</button>
+            <button onclick="addThreeGuest()">+3</button>
+        </div>
+    </div>
+    <div class="new-game"> <button class="new-game-btn" onclick="newGame()">New Game</button>
+    </div>
+    <script src="index.js"></script>
+    <footer>Developed from <b>Scratch</b> 🏗️ by
+        <a href="https://github.com/jwnxx" target="_blank">Jwana</a>.
+    </footer>
+</body>
+
+
+</html>
